@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "slug": "sable-silice-calibre-haute-purete",
+    "name": "Sable de silice calibré haute pureté",
+    "description": "Sable de silice de qualité supérieure, idéal pour les applications industrielles exigeantes.",
+    "image": "https://images.pexels.com/photos/2363577/pexels-photo-2363577.jpeg",
+    "category": "Silice",
+    "applications": ["Verre", "Fonderie", "Construction", "Filtration"],
+    "specs": {
+      "sio2": "95.67%",
+      "fe2o3": "0.34%",
+      "al2o3": "0.85%",
+      "na2o": "0.46%",
+      "k2o": "0.44%",
+      "cao": "0.04%",
+      "tio2": "0.24%",
+      "granulometrie": "0.5–2.0 mm",
+      "humidite": "≤1%",
+      "couleur": "Beige doré",
+      "densite": "1.7 T/m³",
+      "pointFusion": "1800 °C",
+      "packaging": "Big-bags 1T, vrac, sacs 25kg"
+    },
+    "features": [
+      "Haute pureté en SiO2",
+      "Granulométrie contrôlée",
+      "Faible teneur en fer",
+      "Couleur beige doré distinctive"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "poudre-marbre-blanc",
+    "name": "Poudre de marbre blanc",
+    "description": "Poudre de marbre finement broyée pour applications décoratives et industrielles.",
+    "image": "https://images.unsplash.com/photo-1560787313-5e4d84d9b9dd",
+    "category": "Marbre",
+    "applications": ["Construction", "Décoration", "Peinture", "Plastique"],
+    "specs": {
+      "caco3": "≥98%",
+      "granulometrie": "0-100 μm",
+      "blancheur": "≥95%",
+      "humidite": "≤0.5%",
+      "densite": "2.7 T/m³",
+      "ph": "8.5-9.5",
+      "packaging": "Sacs 25kg, big-bags 1T"
+    },
+    "features": [
+      "Blancheur exceptionnelle",
+      "Finesse contrôlée",
+      "Faible absorption d'eau",
+      "Stabilité chimique"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "pierres-decoratives-naturelles",
+    "name": "Pierres décoratives naturelles",
+    "description": "Collection de pierres naturelles pour aménagement paysager et décoration.",
+    "image": "https://images.pexels.com/photos/1181533/pexels-photo-1181533.jpeg",
+    "category": "Pierres",
+    "applications": ["Paysagisme", "Décoration", "Construction", "Aquariophilie"],
+    "specs": {
+      "types": "Granit, Basalte, Quartzite",
+      "granulometrie": "5-40 mm",
+      "couleurs": "Gris, Noir, Beige, Rose",
+      "densite": "2.5-2.8 T/m³",
+      "resistance": "≥150 MPa",
+      "packaging": "Big-bags 1T, vrac"
+    },
+    "features": [
+      "Origine naturelle",
+      "Résistance élevée",
+      "Couleurs variées",
+      "Taille calibrée"
+    ]
+  }
+]

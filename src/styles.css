@@ -1,1 +1,72 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Custom utility classes */
+@layer components {
+  .btn-primary {
+    @apply bg-accent-gold text-primary-black px-6 py-3 rounded-lg font-medium transition-all duration-200 hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-accent-gold focus:ring-offset-2;
+  }
+  
+  .btn-ghost {
+    @apply border border-neutral-gray text-neutral-gray px-6 py-3 rounded-lg font-medium transition-all duration-200 hover:bg-neutral-gray hover:text-primary-white focus:outline-none focus:ring-2 focus:ring-neutral-gray focus:ring-offset-2;
+  }
+  
+  .badge-accent {
+    @apply bg-accent-gold text-primary-black px-3 py-1 rounded-full text-sm font-medium;
+  }
+  
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .section-padding {
+    @apply py-16 lg:py-24;
+  }
+  
+  .image-desaturated {
+    @apply filter grayscale transition-all duration-300 hover:grayscale-0;
+  }
+}
+
+/* Global styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.6;
+  color: #030303;
+  background-color: #FFFFFF;
+}
+
+/* Focus styles for accessibility */
+*:focus {
+  outline: 2px solid #D8B36A;
+  outline-offset: 2px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F5F5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8B36A;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C4A05A;
+}

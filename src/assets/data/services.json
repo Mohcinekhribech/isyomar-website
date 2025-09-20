@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Approvisionnement local",
+    "description": "Livraison rapide et fiable partout au Maroc.",
+    "icon": "truck",
+    "features": [
+      "Réseau de transport national",
+      "Délais de livraison garantis",
+      "Suivi en temps réel",
+      "Stock permanent disponible"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Export international",
+    "description": "Afrique & Moyen-Orient (FOB/CIF) : silice, poudre de marbre, pierres décoratives.",
+    "icon": "globe",
+    "features": [
+      "Certifications internationales",
+      "Documentation douanière complète",
+      "Incoterms FOB/CIF",
+      "Zones : Afrique, Moyen-Orient"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Conditionnement sur mesure",
+    "description": "Big-bags, vrac, sacs personnalisés.",
+    "icon": "package",
+    "features": [
+      "Big-bags 1 tonne",
+      "Sacs 25kg standard",
+      "Conditionnement vrac",
+      "Emballage personnalisé"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Échantillons & support technique",
+    "description": "Échantillons + accompagnement professionnel.",
+    "icon": "support",
+    "features": [
+      "Échantillons gratuits",
+      "Analyse chimique détaillée",
+      "Conseil technique",
+      "Accompagnement projet"
+    ]
+  }
+]
