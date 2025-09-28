@@ -29,16 +29,77 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
         </div>
       </section>
 
-      <!-- Product Image -->
+      <!-- Product Image Gallery -->
       <section class="bg-white py-16">
         <div class="container-custom">
-          <div class="max-w-4xl mx-auto">
-            <img 
-              [src]="product.image" 
-              [alt]="product.name"
-              class="w-full h-96 object-cover rounded-lg shadow-lg image-desaturated"
-              loading="lazy"
-            >
+          <div class="max-w-6xl mx-auto">
+            <!-- Main Image Display -->
+            <div class="relative mb-8">
+              <img 
+                [src]="currentImage" 
+                [alt]="product.name"
+                class="w-full h-96 md:h-[500px] object-cover rounded-2xl shadow-2xl transition-all duration-300"
+                loading="lazy"
+              >
+              
+              <!-- Navigation Arrows (if multiple images) -->
+              <div *ngIf="hasMultipleImages" class="absolute inset-y-0 left-0 right-0 flex items-center justify-between px-4">
+                <button 
+                  (click)="selectImage(selectedImageIndex > 0 ? selectedImageIndex - 1 : (product.images?.length || 1) - 1)"
+                  class="w-12 h-12 bg-black/50 hover:bg-black/70 text-white rounded-full flex items-center justify-center transition-all duration-200 backdrop-blur-sm"
+                  aria-label="Image precedente"
+                >
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                  </svg>
+                </button>
+                <button 
+                  (click)="selectImage(selectedImageIndex < (product.images?.length || 1) - 1 ? selectedImageIndex + 1 : 0)"
+                  class="w-12 h-12 bg-black/50 hover:bg-black/70 text-white rounded-full flex items-center justify-center transition-all duration-200 backdrop-blur-sm"
+                  aria-label="Image suivante"
+                >
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <!-- Image Counter -->
+              <div *ngIf="hasMultipleImages" class="absolute top-4 right-4 bg-black/50 text-white px-3 py-1 rounded-full text-sm backdrop-blur-sm">
+                {{ selectedImageIndex + 1 }} / {{ product.images?.length }}
+              </div>
+            </div>
+
+            <!-- Thumbnail Gallery -->
+            <div *ngIf="hasMultipleImages" class="grid grid-cols-4 md:grid-cols-6 lg:grid-cols-9 gap-4">
+              <button 
+                *ngFor="let image of product.images; let i = index"
+                (click)="selectImage(i)"
+                [class]="'relative overflow-hidden rounded-lg transition-all duration-200 hover:scale-105 ' + 
+                         (selectedImageIndex === i ? 'ring-4 ring-accent-gold scale-105' : 'hover:shadow-lg')"
+                class="aspect-square"
+                  [attr.aria-label]="'Voir image ' + (i + 1)"
+              >
+                <img 
+                  [src]="image" 
+                  [alt]="product.name + ' - Image ' + (i + 1)"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                >
+                <!-- Active indicator -->
+                <div *ngIf="selectedImageIndex === i" 
+                     class="absolute inset-0 bg-accent-gold/20 flex items-center justify-center">
+                  <svg class="w-6 h-6 text-accent-gold" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                  </svg>
+                </div>
+              </button>
+            </div>
+
+            <!-- Single Image Fallback -->
+            <div *ngIf="!hasMultipleImages" class="text-center text-neutral-gray">
+              <p class="text-sm">Image principale du produit</p>
+            </div>
           </div>
         </div>
       </section>
@@ -101,12 +162,6 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
             <a href="/contact" class="btn-primary">
               Demander un devis
             </a>
-            <button 
-              (click)="downloadDatasheet()"
-              class="btn-ghost"
-            >
-              Télécharger la fiche PDF
-            </button>
             <a 
               href="https://wa.me/212XXXXXXXXX?text=Bonjour%20ISYOMAR,%20je%20m'intéresse%20au%20produit%20{{ product.name }}"
               target="_blank" 
@@ -139,6 +194,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
 })
 export class ProductDetailComponent implements OnInit {
   product: Product | undefined;
+  selectedImageIndex = 0;
 
   constructor(
     private route: ActivatedRoute,
@@ -161,8 +217,20 @@ export class ProductDetailComponent implements OnInit {
     });
   }
 
-  downloadDatasheet() {
-    // Simuler le téléchargement d'une fiche technique
-    alert('Téléchargement de la fiche technique en cours...');
+
+  selectImage(index: number) {
+    this.selectedImageIndex = index;
+  }
+
+  get currentImage() {
+    if (!this.product) return '';
+    if (this.product.images && this.product.images.length > 0) {
+      return this.product.images[this.selectedImageIndex];
+    }
+    return this.product.image;
+  }
+
+  get hasMultipleImages() {
+    return this.product?.images && this.product.images.length > 1;
   }
 }

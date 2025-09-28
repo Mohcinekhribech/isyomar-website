@@ -69,7 +69,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
             <img 
               src="https://images.pexels.com/photos/248152/pexels-photo-248152.jpeg" 
               alt="Laboratoire de contrôle qualité"
-              class="w-full h-64 object-cover rounded-lg image-desaturated"
+              class="w-full h-64 object-cover rounded-lg"
               loading="lazy"
             >
           </div>
@@ -182,7 +182,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
             <img 
               src="https://images.pexels.com/photos/1181533/pexels-photo-1181533.jpeg" 
               alt="Site industriel respectueux de l'environnement"
-              class="w-full h-64 object-cover rounded-lg image-desaturated"
+              class="w-full h-64 object-cover rounded-lg"
               loading="lazy"
             >
           </div>

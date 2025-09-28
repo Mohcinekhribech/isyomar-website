@@ -47,7 +47,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
             <img 
               src="https://images.unsplash.com/photo-1560787313-5e4d84d9b9dd" 
               alt="Carrière ISYOMAR"
-              class="w-full h-64 object-cover rounded-lg image-desaturated"
+              class="w-full h-64 object-cover rounded-lg"
               loading="lazy"
             >
           </div>

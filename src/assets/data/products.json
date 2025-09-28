@@ -3,10 +3,22 @@
     "id": 1,
     "slug": "sable-silice-calibre-haute-purete",
     "name": "Sable de silice calibré haute pureté",
-    "description": "Sable de silice de qualité supérieure, idéal pour les applications industrielles exigeantes.",
-    "image": "https://images.pexels.com/photos/2363577/pexels-photo-2363577.jpeg",
+    "description": "Notre produit phare - sable de silice de qualité supérieure, idéal pour les applications industrielles exigeantes. Premier distributeur de silice au Maroc depuis 2008.",
+    "image": "assets/products/silice/silice1.jpeg",
+    "images": [
+      "assets/products/silice/silice1.jpeg",
+      "assets/products/silice/silice2.jpeg",
+      "assets/products/silice/silice3.jpeg",
+      "assets/products/silice/silice4.jpeg",
+      "assets/products/silice/silice5.jpeg",
+      "assets/products/silice/silice6.jpeg",
+      "assets/products/silice/silice7.jpeg",
+      "assets/products/silice/silice8.jpeg",
+      "assets/products/silice/silice9.jpeg"
+    ],
     "category": "Silice",
-    "applications": ["Verre", "Fonderie", "Construction", "Filtration"],
+    "isMainProduct": true,
+    "applications": ["Verre", "Fonderie", "Construction", "Filtration", "Céramique", "Chimie", "Aquaculture", "Pisciculture"],
     "specs": {
       "sio2": "95.67%",
       "fe2o3": "0.34%",
@@ -23,57 +35,50 @@
       "packaging": "Big-bags 1T, vrac, sacs 25kg"
     },
     "features": [
-      "Haute pureté en SiO2",
-      "Granulométrie contrôlée",
-      "Faible teneur en fer",
-      "Couleur beige doré distinctive"
+      "Haute pureté en SiO2 (95.67%)",
+      "Granulométrie contrôlée et calibrée",
+      "Faible teneur en fer et impuretés",
+      "Couleur beige doré distinctive",
+      "Certifié ISO 9001",
+      "Traçabilité complète",
+      "Résistance thermique élevée",
+      "Neutralité chimique"
     ]
   },
   {
     "id": 2,
-    "slug": "poudre-marbre-blanc",
-    "name": "Poudre de marbre blanc",
-    "description": "Poudre de marbre finement broyée pour applications décoratives et industrielles.",
-    "image": "https://images.unsplash.com/photo-1560787313-5e4d84d9b9dd",
-    "category": "Marbre",
-    "applications": ["Construction", "Décoration", "Peinture", "Plastique"],
+    "slug": "sable-de-tarfaya",
+    "name": "Sable de Tarfaya",
+    "description": "Sable de construction de qualité supérieure extrait de la région de Tarfaya. Idéal pour les applications BTP et construction, ce sable naturel offre d'excellentes propriétés pour le béton, les enduits et les mortiers.",
+    "image": "assets/products/sable_de_terfaya/sable_de_terfaya1.jpeg",
+    "images": [
+      "assets/products/sable_de_terfaya/sable_de_terfaya1.jpeg",
+      "assets/products/sable_de_terfaya/sable_de_terfaya2.jpeg"
+    ],
+    "category": "Sable de Construction",
+    "isMainProduct": false,
+    "applications": ["Construction", "BTP", "Béton", "Enduits", "Mortiers", "Préfabriqués", "Carrelage", "Pavés"],
     "specs": {
-      "caco3": "≥98%",
-      "granulometrie": "0-100 μm",
-      "blancheur": "≥95%",
-      "humidite": "≤0.5%",
-      "densite": "2.7 T/m³",
-      "ph": "8.5-9.5",
-      "packaging": "Sacs 25kg, big-bags 1T"
+      "granulometrie": "0-5 mm",
+      "humidite": "≤3%",
+      "couleur": "Beige clair",
+      "densite": "1.4-1.6 T/m³",
+      "proprete": "≥95%",
+      "teneurArgile": "≤2%",
+      "equivalentSable": "≥80%",
+      "resistance": "≥15 MPa",
+      "ph": "6.5-8.5",
+      "packaging": "Big-bags 1T, vrac, sacs 25kg"
     },
     "features": [
-      "Blancheur exceptionnelle",
-      "Finesse contrôlée",
-      "Faible absorption d'eau",
-      "Stabilité chimique"
-    ]
-  },
-  {
-    "id": 3,
-    "slug": "pierres-decoratives-naturelles",
-    "name": "Pierres décoratives naturelles",
-    "description": "Collection de pierres naturelles pour aménagement paysager et décoration.",
-    "image": "https://images.pexels.com/photos/1181533/pexels-photo-1181533.jpeg",
-    "category": "Pierres",
-    "applications": ["Paysagisme", "Décoration", "Construction", "Aquariophilie"],
-    "specs": {
-      "types": "Granit, Basalte, Quartzite",
-      "granulometrie": "5-40 mm",
-      "couleurs": "Gris, Noir, Beige, Rose",
-      "densite": "2.5-2.8 T/m³",
-      "resistance": "≥150 MPa",
-      "packaging": "Big-bags 1T, vrac"
-    },
-    "features": [
-      "Origine naturelle",
-      "Résistance élevée",
-      "Couleurs variées",
-      "Taille calibrée"
+      "Qualité supérieure pour construction",
+      "Granulométrie optimale pour béton",
+      "Faible teneur en argile",
+      "Propreté garantie",
+      "Origine naturelle de Tarfaya",
+      "Conforme aux normes BTP",
+      "Facilité de mise en œuvre",
+      "Résistance mécanique élevée"
     ]
   }
 ]

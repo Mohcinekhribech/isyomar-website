@@ -13,7 +13,7 @@ import { Product } from '../../models/product.model';
         <img 
           [src]="product.image" 
           [alt]="product.name"
-          class="w-full h-48 object-cover image-desaturated group-hover:scale-105 transition-transform duration-300"
+          class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
           loading="lazy"
         >
       </div>

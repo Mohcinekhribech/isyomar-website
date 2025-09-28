@@ -26,9 +26,6 @@
     @apply py-16 lg:py-24;
   }
   
-  .image-desaturated {
-    @apply filter grayscale transition-all duration-300 hover:grayscale-0;
-  }
 }
 
 /* Global styles */

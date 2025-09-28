@@ -12,7 +12,7 @@ import { Application } from '../../models/application.model';
         <img 
           [src]="application.image" 
           [alt]="application.title"
-          class="w-full h-48 object-cover image-desaturated group-hover:scale-105 transition-transform duration-300"
+          class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
           loading="lazy"
         >
       </div>

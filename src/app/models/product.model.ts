@@ -4,7 +4,9 @@ export interface Product {
   name: string;
   description: string;
   image: string;
+  images?: string[];
   category: string;
+  isMainProduct?: boolean;
   applications: string[];
   specs: ProductSpecs;
   features: string[];
@@ -29,5 +31,9 @@ export interface ProductSpecs {
   types?: string;
   couleurs?: string;
   resistance?: string;
+  porosite?: string;
+  proprete?: string;
+  teneurArgile?: string;
+  equivalentSable?: string;
   packaging: string;
 }
