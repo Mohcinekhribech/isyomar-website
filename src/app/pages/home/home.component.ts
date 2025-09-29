@@ -32,7 +32,7 @@ import { LogoCloudComponent } from '../../components/logo-cloud/logo-cloud.compo
   template: `
     <!-- Hero Section -->
     <app-hero
-      title="ISYOMAR – Premier distributeur de silice au Maroc depuis 2008"
+      title="ISYOMAR – Distributeur de silice au Maroc depuis 2008"
       subtitle="Qualité, fiabilité et expertise au service de l'industrie et du BTP."
       [ctas]="heroCtas"
     ></app-hero>

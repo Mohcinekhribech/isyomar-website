@@ -7,7 +7,7 @@ import { CommonModule } from '@angular/common';
   imports: [CommonModule],
   template: `
     <a 
-      href="https://wa.me/212XXXXXXXXX?text=Bonjour%20ISYOMAR,%20je%20souhaite%20obtenir%20un%20devis"
+      href="https://wa.me/0638043946?text=Bonjour%20ISYOMAR,%20je%20souhaite%20obtenir%20un%20devis"
       target="_blank"
       rel="noopener noreferrer"
       class="fixed bottom-6 right-6 w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300 z-50 group"
