@@ -4,12 +4,11 @@ import { RouterModule } from '@angular/router';
 import { ProductsService } from '../../services/products.service';
 import { Product } from '../../models/product.model';
 import { ProductCardComponent } from '../../components/product-card/product-card.component';
-import { SectionTitleComponent } from '../../components/section-title/section-title.component';
 
 @Component({
   selector: 'app-products',
   standalone: true,
-  imports: [CommonModule, RouterModule, ProductCardComponent, SectionTitleComponent],
+  imports: [CommonModule, RouterModule, ProductCardComponent],
   template: `
     <!-- Hero Section -->
     <section class="bg-primary-black text-primary-white section-padding">
@@ -19,7 +18,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
             Nos Produits
           </h1>
           <p class="text-xl text-gray-300 mb-8">
-            Découvrez notre gamme complète de matières premières de qualité supérieure pour l'industrie et le BTP.
+            Découvrez notre gamme de produits de qualité supérieure : sable de silice haute pureté et sable de construction de Tarfaya.
           </p>
         </div>
       </div>
@@ -44,7 +43,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
     <!-- Products Grid -->
     <section class="section-padding bg-white">
       <div class="container-custom">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
           <app-product-card *ngFor="let product of filteredProducts" [product]="product"></app-product-card>
         </div>
         
@@ -55,9 +54,9 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
     </section>
 
     <!-- CTA Section -->
-    <section class="bg-accent-gold text-primary-black section-padding">
+    <section class="bg-white text-primary-black section-padding">
       <div class="container-custom text-center">
-        <h2 class="text-3xl font-bold mb-4">
+        <h2 class="text-3xl font-bold mb-4 text-accent-gold">
           Besoin d'un produit spécifique ?
         </h2>
         <p class="text-lg mb-8 max-w-2xl mx-auto">
@@ -85,7 +84,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
 export class ProductsComponent implements OnInit {
   products: Product[] = [];
   filteredProducts: Product[] = [];
-  categories: string[] = ['Tous', 'Silice', 'Marbre', 'Pierres'];
+  categories: string[] = ['Tous', 'Silice', 'Sable de Construction'];
   selectedCategory: string = 'Tous';
 
   constructor(private productsService: ProductsService) {}

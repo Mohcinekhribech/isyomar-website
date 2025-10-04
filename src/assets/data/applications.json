@@ -1,49 +1,49 @@
 [
   {
     "id": 1,
-    "title": "Verre",
-    "description": "Production de verre plat, verre creux et fibres de verre.",
+    "title": "Industrie du Verre",
+    "description": "Production de verre plat, verre creux, fibres de verre et céramique avec notre sable de silice haute pureté.",
     "image": "https://images.pexels.com/photos/258160/pexels-photo-258160.jpeg",
-    "products": ["Sable de silice calibré"],
+    "products": ["Silice"],
     "specs": {
-      "purity": "SiO2 ≥95%",
+      "purity": "SiO2 95-99%",
       "iron": "Fe2O3 ≤0.5%",
-      "granulometry": "0.1-0.5 mm"
+      "granulometry": "0.1-0.6 mm / 0.5-5.0 mm"
     }
   },
   {
     "id": 2,
     "title": "Fonderie & Métallurgie",
-    "description": "Moules de fonderie et procédés métallurgiques.",
+    "description": "Moules de fonderie, coulée de métaux et procédés métallurgiques avec nos sables réfractaires.",
     "image": "https://images.pexels.com/photos/1181533/pexels-photo-1181533.jpeg",
-    "products": ["Sable de silice calibré"],
+    "products": ["Silice"],
     "specs": {
-      "purity": "SiO2 ≥98%",
-      "granulometry": "0.5-2.0 mm",
-      "refractoriness": "≥1600°C"
+      "purity": "SiO2 95-99%",
+      "granulometry": "0.1-0.6 mm / 0.5-5.0 mm",
+      "meltingPoint": "1700-1800°C"
     }
   },
   {
     "id": 3,
-    "title": "Construction",
-    "description": "Bétons, mortiers, enduits et matériaux de construction.",
+    "title": "Construction & BTP",
+    "description": "Bétons haute performance, mortiers, enduits et matériaux de construction avec nos sables calibrés.",
     "image": "https://images.pexels.com/photos/2363577/pexels-photo-2363577.jpeg",
-    "products": ["Sable de silice", "Poudre de marbre"],
+    "products": ["Silice", "Sable de Tarfaya"],
     "specs": {
-      "granulometry": "0-5 mm",
-      "purity": "SiO2 ≥90%",
-      "moisture": "≤2%"
+      "granulometry": "0-5 mm (Tarfaya) / 0.1-5.0 mm (Silice)",
+      "purity": "SiO2 95-99% (Silice)",
+      "moisture": "≤1% (Silice) / ≤3% (Tarfaya)"
     }
   },
   {
     "id": 4,
     "title": "Filtration & Environnement",
-    "description": "Filtres à sable, traitement des eaux et applications environnementales.",
+    "description": "Filtres à sable, traitement des eaux potables et piscines avec notre sable de silice calibré.",
     "image": "https://images.pexels.com/photos/248152/pexels-photo-248152.jpeg",
-    "products": ["Sable de silice calibré"],
+    "products": ["Silice"],
     "specs": {
-      "purity": "SiO2 ≥95%",
-      "granulometry": "0.5-2.0 mm",
+      "purity": "SiO2 95-99%",
+      "granulometry": "0.1-0.6 mm / 0.5-5.0 mm",
       "uniformity": "Coefficient ≤1.5"
     }
   }

@@ -96,9 +96,6 @@ import { LogoCloudComponent } from '../../components/logo-cloud/logo-cloud.compo
 
           <!-- Product Information -->
           <div class="order-1 lg:order-2">
-            <div class="inline-flex items-center px-4 py-2 bg-accent-gold text-primary-black rounded-full text-sm font-semibold mb-6">
-              ⭐ Produit Phare
-            </div>
             
             <h2 class="text-3xl md:text-4xl font-bold text-primary-black mb-6">
               {{ mainProduct.name }}
@@ -202,7 +199,7 @@ import { LogoCloudComponent } from '../../components/logo-cloud/logo-cloud.compo
             </div>
             <h3 class="text-xl font-semibold text-primary-black mb-4">Qualité Garantie</h3>
             <p class="text-neutral-gray">
-              Contrôle qualité rigoureux et certifications internationales pour des produits conformes aux standards les plus exigeants.
+              Contrôle qualité rigoureux pour des produits conformes aux standards les plus exigeants.
             </p>
           </div>
           

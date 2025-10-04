@@ -15,7 +15,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
             À propos d'ISYOMAR
           </h1>
           <p class="text-xl text-gray-300 mb-8">
-            17 années d'expérience au service de l'excellence industrielle
+            +15 années d'expérience au service de l'excellence industrielle
           </p>
         </div>
       </div>
@@ -33,8 +33,8 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
                 commercialisation de la silice ainsi que d'autres matières premières (poudre de marbre, pierres décoratives).
               </p>
               <p>
-                Forts de 17 années d'expérience, nous proposons des solutions fiables et durables pour l'industrie, 
-                le BTP et la décoration.
+                Forts de +15 années d'expérience, nous proposons des solutions fiables et durables pour l'industrie, 
+                le BTP et la décoration. Notre site s'étend sur une superficie de +10K m2.
               </p>
               <p>
                 Notre expertise reconnue et notre engagement qualité nous permettent de servir une clientèle 
@@ -45,7 +45,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
           
           <div class="bg-neutral-light rounded-lg p-8">
             <img 
-              src="https://images.unsplash.com/photo-1560787313-5e4d84d9b9dd" 
+              src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg" 
               alt="Carrière ISYOMAR"
               class="w-full h-64 object-cover rounded-lg"
               loading="lazy"
@@ -126,15 +126,15 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div class="text-center">
             <div class="w-20 h-20 bg-accent-gold rounded-full flex items-center justify-center mx-auto mb-6">
-              <span class="text-primary-black font-bold text-2xl">50K</span>
+              <span class="text-primary-black font-bold text-2xl">5K</span>
             </div>
-            <h3 class="text-2xl font-bold text-primary-black mb-2">Tonnes/an</h3>
+            <h3 class="text-2xl font-bold text-primary-black mb-2">Tonnes/mois</h3>
             <p class="text-neutral-gray">Capacité de production annuelle</p>
           </div>
           
           <div class="text-center">
             <div class="w-20 h-20 bg-accent-gold rounded-full flex items-center justify-center mx-auto mb-6">
-              <span class="text-primary-black font-bold text-2xl">15+</span>
+              <span class="text-primary-black font-bold text-2xl">10+</span>
             </div>
             <h3 class="text-2xl font-bold text-primary-black mb-2">Pays</h3>
             <p class="text-neutral-gray">Zones d'export international</p>
@@ -142,7 +142,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
           
           <div class="text-center">
             <div class="w-20 h-20 bg-accent-gold rounded-full flex items-center justify-center mx-auto mb-6">
-              <span class="text-primary-black font-bold text-2xl">200+</span>
+              <span class="text-primary-black font-bold text-2xl">50+</span>
             </div>
             <h3 class="text-2xl font-bold text-primary-black mb-2">Clients</h3>
             <p class="text-neutral-gray">Entreprises partenaires</p>
@@ -278,9 +278,9 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
     </section>
 
     <!-- CTA Section -->
-    <section class="bg-accent-gold text-primary-black section-padding">
+    <section class="bg-white text-primary-black section-padding">
       <div class="container-custom text-center">
-        <h2 class="text-3xl font-bold mb-4">
+        <h2 class="text-3xl font-bold mb-4 text-accent-gold">
           Rejoignez nos partenaires
         </h2>
         <p class="text-lg mb-8 max-w-2xl mx-auto">

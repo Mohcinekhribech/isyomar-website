@@ -86,9 +86,9 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
     </section>
 
     <!-- CTA Section -->
-    <section class="bg-accent-gold text-primary-black section-padding">
+    <section class="bg-white text-primary-black section-padding">
       <div class="container-custom text-center">
-        <h2 class="text-3xl font-bold mb-4">
+        <h2 class="text-3xl font-bold mb-4 text-accent-gold">
           Prêt à démarrer votre projet ?
         </h2>
         <p class="text-lg mb-8 max-w-2xl mx-auto">

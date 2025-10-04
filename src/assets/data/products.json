@@ -2,8 +2,8 @@
   {
     "id": 1,
     "slug": "sable-silice-calibre-haute-purete",
-    "name": "Sable de silice calibré haute pureté",
-    "description": "Notre produit phare - sable de silice de qualité supérieure, idéal pour les applications industrielles exigeantes. Premier distributeur de silice au Maroc depuis 2008.",
+    "name": "Silice",
+    "description": "Notre produit phare - sable de silice de qualité supérieure, idéal pour les applications industrielles exigeantes. distributeur de silice au Maroc depuis 2008.",
     "image": "assets/products/silice/silice1.jpeg",
     "images": [
       "assets/products/silice/silice1.jpeg",
@@ -20,29 +20,29 @@
     "isMainProduct": true,
     "applications": ["Verre", "Fonderie", "Construction", "Filtration", "Céramique", "Chimie", "Aquaculture", "Pisciculture"],
     "specs": {
-      "sio2": "95.67%",
-      "fe2o3": "0.34%",
-      "al2o3": "0.85%",
-      "na2o": "0.46%",
-      "k2o": "0.44%",
-      "cao": "0.04%",
-      "tio2": "0.24%",
-      "granulometrie": "0.5–2.0 mm",
-      "humidite": "≤1%",
-      "couleur": "Beige doré",
-      "densite": "1.7 T/m³",
-      "pointFusion": "1800 °C",
-      "packaging": "Big-bags 1T, vrac, sacs 25kg"
+      "sio2": "95-99%",
+      "fe2o3": "0.50%",
+      "al2o3": "0.8%",
+      "na2o": "0.4%",
+      "k2o": "0.4%",
+      "cao": "0.3%",
+      "tio2": "0.2%",
+      "granulometrie": "Poudre fine < 100 µm; Sable calibré: 0,1-0,6 mm / 0,5-5,0 mm",
+      "humidite": "1%",
+      "couleur": "Beige clair à blanc cassé",
+      "densite": "1.6-1.7 T/m³",
+      "pointFusion": "1700-1800 °C",
+      "packaging": "Sacs 25kg/50kg, Big-bags 1000kg, Vrac"
     },
     "features": [
-      "Haute pureté en SiO2 (95.67%)",
-      "Granulométrie contrôlée et calibrée",
-      "Faible teneur en fer et impuretés",
-      "Couleur beige doré distinctive",
-      "Certifié ISO 9001",
-      "Traçabilité complète",
-      "Résistance thermique élevée",
-      "Neutralité chimique"
+      "Haute pureté en SiO2 (95-99%)",
+      "Granulométrie variée: poudre fine < 100 µm à sable calibré 0,1-5,0 mm",
+      "Faible teneur en oxydes métalliques",
+      "Couleur beige clair à blanc cassé",
+      "Origine: sites miniers marocains contrôlés",
+      "Contrôles qualité réguliers",
+      "Point de fusion élevé (1700-1800°C)",
+      "Conditionnement flexible: sacs, big-bags, vrac"
     ]
   },
   {

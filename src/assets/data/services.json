@@ -1,6 +1,18 @@
 [
   {
     "id": 1,
+    "title": "Échantillons & support technique",
+    "description": "Échantillons + accompagnement professionnel.",
+    "icon": "support",
+    "features": [
+      "Échantillons gratuits",
+      "Analyse chimique détaillée",
+      "Conseil technique",
+      "Accompagnement projet"
+    ]
+  },
+  {
+    "id": 2,
     "title": "Approvisionnement local",
     "description": "Livraison rapide et fiable partout au Maroc.",
     "icon": "truck",
@@ -12,7 +24,7 @@
     ]
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "Export international",
     "description": "Afrique & Moyen-Orient (FOB/CIF) : silice, poudre de marbre, pierres décoratives.",
     "icon": "globe",
@@ -24,7 +36,7 @@
     ]
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "Conditionnement sur mesure",
     "description": "Big-bags, vrac, sacs personnalisés.",
     "icon": "package",
@@ -33,18 +45,6 @@
       "Sacs 25kg standard",
       "Conditionnement vrac",
       "Emballage personnalisé"
-    ]
-  },
-  {
-    "id": 4,
-    "title": "Échantillons & support technique",
-    "description": "Échantillons + accompagnement professionnel.",
-    "icon": "support",
-    "features": [
-      "Échantillons gratuits",
-      "Analyse chimique détaillée",
-      "Conseil technique",
-      "Accompagnement projet"
     ]
   }
 ]

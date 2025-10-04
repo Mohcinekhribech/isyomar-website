@@ -190,69 +190,13 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
       </div>
     </section>
 
-    <!-- Certifications Section -->
-    <section class="section-padding bg-neutral-light">
-      <div class="container-custom">
-        <app-section-title
-          title="Certifications"
-          subtitle="Nos certifications témoignent de notre engagement qualité"
-        ></app-section-title>
-        
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          <div class="bg-white rounded-lg p-8 text-center shadow-lg hover:shadow-xl transition-shadow duration-300">
-            <div class="w-20 h-20 bg-accent-gold rounded-full flex items-center justify-center mx-auto mb-6">
-              <span class="text-primary-black font-bold text-2xl">ISO</span>
-            </div>
-            <h3 class="text-lg font-semibold text-primary-black mb-2">ISO 9001:2015</h3>
-            <p class="text-sm text-neutral-gray mb-4">Système de management de la qualité</p>
-            <button class="text-accent-gold text-sm font-medium hover:underline">
-              Voir le certificat
-            </button>
-          </div>
-          
-          <div class="bg-white rounded-lg p-8 text-center shadow-lg hover:shadow-xl transition-shadow duration-300">
-            <div class="w-20 h-20 bg-accent-gold rounded-full flex items-center justify-center mx-auto mb-6">
-              <span class="text-primary-black font-bold text-2xl">ENV</span>
-            </div>
-            <h3 class="text-lg font-semibold text-primary-black mb-2">ISO 14001:2015</h3>
-            <p class="text-sm text-neutral-gray mb-4">Système de management environnemental</p>
-            <button class="text-accent-gold text-sm font-medium hover:underline">
-              Voir le certificat
-            </button>
-          </div>
-          
-          <div class="bg-white rounded-lg p-8 text-center shadow-lg hover:shadow-xl transition-shadow duration-300">
-            <div class="w-20 h-20 bg-accent-gold rounded-full flex items-center justify-center mx-auto mb-6">
-              <span class="text-primary-black font-bold text-2xl">OHS</span>
-            </div>
-            <h3 class="text-lg font-semibold text-primary-black mb-2">OHSAS 18001</h3>
-            <p class="text-sm text-neutral-gray mb-4">Système de management de la sécurité</p>
-            <button class="text-accent-gold text-sm font-medium hover:underline">
-              Voir le certificat
-            </button>
-          </div>
-          
-          <div class="bg-white rounded-lg p-8 text-center shadow-lg hover:shadow-xl transition-shadow duration-300">
-            <div class="w-20 h-20 bg-accent-gold rounded-full flex items-center justify-center mx-auto mb-6">
-              <span class="text-primary-black font-bold text-2xl">MIN</span>
-            </div>
-            <h3 class="text-lg font-semibold text-primary-black mb-2">Ministère de l'Industrie</h3>
-            <p class="text-sm text-neutral-gray mb-4">Autorisation d'exploitation</p>
-            <button class="text-accent-gold text-sm font-medium hover:underline">
-              Voir le certificat
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- CTA Section -->
-    <section class="bg-primary-black text-primary-white section-padding">
+    <section class="bg-white text-primary-black section-padding">
       <div class="container-custom text-center">
-        <h2 class="text-3xl font-bold mb-4">
+        <h2 class="text-3xl font-bold mb-4 text-accent-gold">
           Besoin de plus d'informations ?
         </h2>
-        <p class="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
+        <p class="text-lg text-neutral-gray mb-8 max-w-2xl mx-auto">
           Notre équipe qualité est à votre disposition pour répondre à toutes vos questions sur nos certifications et processus.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">

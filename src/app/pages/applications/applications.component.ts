@@ -18,7 +18,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
             Applications
           </h1>
           <p class="text-xl text-gray-300 mb-8">
-            Découvrez les nombreux secteurs d'application de nos produits de qualité.
+            Découvrez les applications industrielles de notre sable de silice haute pureté et de notre sable de construction de Tarfaya.
           </p>
         </div>
       </div>
@@ -38,7 +38,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
       <div class="container-custom">
         <app-section-title
           title="Secteurs d'activité"
-          subtitle="Nos produits servent de nombreux secteurs industriels"
+          subtitle="Nos sables de silice et de construction servent de nombreux secteurs industriels"
         ></app-section-title>
         
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -86,11 +86,11 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
             </div>
             <h3 class="text-xl font-semibold text-primary-black mb-4">Construction & BTP</h3>
             <p class="text-neutral-gray mb-4">
-              Matériaux de construction, bétons et mortiers avec nos produits calibrés.
+              Bétons haute performance, mortiers et enduits avec notre sable de silice et sable de Tarfaya.
             </p>
             <ul class="text-sm text-neutral-gray space-y-2">
-              <li>• Bétons haute performance</li>
-              <li>• Mortiers et enduits</li>
+              <li>• Bétons haute performance (Silice)</li>
+              <li>• Mortiers et enduits (Tarfaya)</li>
               <li>• Revêtements décoratifs</li>
               <li>• Matériaux de finition</li>
             </ul>
@@ -104,62 +104,27 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
             </div>
             <h3 class="text-xl font-semibold text-primary-black mb-4">Filtration & Environnement</h3>
             <p class="text-neutral-gray mb-4">
-              Traitement des eaux et applications environnementales avec nos sables filtrants.
+              Filtres à sable, traitement des eaux potables et piscines avec notre sable de silice calibré.
             </p>
             <ul class="text-sm text-neutral-gray space-y-2">
-              <li>• Filtres à sable</li>
-              <li>• Traitement des eaux</li>
+              <li>• Filtres à sable haute performance</li>
+              <li>• Traitement des eaux potables</li>
+              <li>• Filtres de piscines</li>
               <li>• Épuration industrielle</li>
-              <li>• Applications environnementales</li>
             </ul>
           </div>
           
-          <div class="bg-white rounded-lg p-8 shadow-lg">
-            <div class="w-16 h-16 bg-accent-gold rounded-full flex items-center justify-center mb-6">
-              <svg class="w-8 h-8 text-primary-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v12a4 4 0 004 4h4a2 2 0 002-2V5z"></path>
-              </svg>
-            </div>
-            <h3 class="text-xl font-semibold text-primary-black mb-4">Peinture & Plastique</h3>
-            <p class="text-neutral-gray mb-4">
-              Charges minérales pour peintures, plastiques et composites avec notre poudre de marbre.
-            </p>
-            <ul class="text-sm text-neutral-gray space-y-2">
-              <li>• Peintures décoratives</li>
-              <li>• Plastiques techniques</li>
-              <li>• Composites</li>
-              <li>• Revêtements industriels</li>
-            </ul>
-          </div>
-          
-          <div class="bg-white rounded-lg p-8 shadow-lg">
-            <div class="w-16 h-16 bg-accent-gold rounded-full flex items-center justify-center mb-6">
-              <svg class="w-8 h-8 text-primary-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
-              </svg>
-            </div>
-            <h3 class="text-xl font-semibold text-primary-black mb-4">Paysagisme & Décoration</h3>
-            <p class="text-neutral-gray mb-4">
-              Pierres décoratives naturelles pour aménagement paysager et décoration.
-            </p>
-            <ul class="text-sm text-neutral-gray space-y-2">
-              <li>• Aménagement paysager</li>
-              <li>• Décoration intérieure</li>
-              <li>• Aquariophilie</li>
-              <li>• Jardins zen</li>
-            </ul>
-          </div>
         </div>
       </div>
     </section>
 
     <!-- CTA Section -->
-    <section class="bg-primary-black text-primary-white section-padding">
+    <section class="bg-white text-primary-black section-padding">
       <div class="container-custom text-center">
-        <h2 class="text-3xl font-bold mb-4">
+        <h2 class="text-3xl font-bold mb-4 text-accent-gold">
           Votre application n'est pas listée ?
         </h2>
-        <p class="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
+        <p class="text-lg text-neutral-gray mb-8 max-w-2xl mx-auto">
           Notre équipe technique peut vous conseiller sur l'utilisation de nos produits pour votre application spécifique.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
