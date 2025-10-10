@@ -62,11 +62,20 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
                   </div>
                   <div>
                     <h3 class="text-lg font-semibold text-primary-black mb-2">Téléphone</h3>
-                    <p class="text-neutral-gray">
-                      <a href="tel:+212XXXXXXXXX" class="hover:text-accent-gold transition-colors">
-                        +212 XXX XXX XXX
-                      </a>
-                    </p>
+                    <div class="space-y-2">
+                      <p class="text-neutral-gray">
+                        <span class="font-medium">Responsable commercial:</span><br>
+                        <a href="tel:+212662776576" class="hover:text-accent-gold transition-colors">
+                          +212 662 776 576
+                        </a>
+                      </p>
+                      <p class="text-neutral-gray">
+                        <span class="font-medium">Responsable technique:</span><br>
+                        <a href="tel:+212668206491" class="hover:text-accent-gold transition-colors">
+                          +212 6 68 20 64 91
+                        </a>
+                      </p>
+                    </div>
                   </div>
                 </div>
                 
@@ -115,7 +124,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
                 Pour une réponse rapide, contactez-nous directement sur WhatsApp.
               </p>
               <a 
-                href="https://wa.me/212XXXXXXXXX?text=Bonjour%20ISYOMAR,%20je%20souhaite%20obtenir%20des%20informations"
+                href="https://wa.me/212662776576?text=Bonjour%20ISYOMAR,%20je%20souhaite%20obtenir%20des%20informations"
                 target="_blank" 
                 rel="noopener noreferrer"
                 class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg font-medium transition-colors duration-200 inline-flex items-center gap-2"
