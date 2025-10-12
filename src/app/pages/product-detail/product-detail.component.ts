@@ -17,7 +17,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
         <div class="container-custom">
           <div class="max-w-4xl mx-auto text-center">
             <div class="mb-4">
-              <span class="badge-accent">{{ product.category }}</span>
+              <span class="badge-category">{{ product.category }}</span>
             </div>
             <h1 class="text-4xl md:text-5xl font-bold mb-6">
               {{ product.name }}
@@ -159,7 +159,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
             Contactez-nous pour obtenir un devis personnalisé ou des échantillons gratuits.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="/contact" class="btn-primary">
+            <a routerLink="/contact" class="btn-primary">
               Demander un devis
             </a>
             <a 

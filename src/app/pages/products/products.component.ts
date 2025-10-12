@@ -63,7 +63,7 @@ import { ProductCardComponent } from '../../components/product-card/product-card
           Notre équipe technique peut vous conseiller sur le produit le plus adapté à votre application.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="/contact" class="btn-ghost">
+          <a routerLink="/contact" class="btn-ghost">
             Demander un conseil
           </a>
           <a href="https://wa.me/212XXXXXXXXX?text=Bonjour%20ISYOMAR,%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20produits" 

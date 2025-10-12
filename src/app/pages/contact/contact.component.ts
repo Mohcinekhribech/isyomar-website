@@ -48,8 +48,10 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
                   <div>
                     <h3 class="text-lg font-semibold text-primary-black mb-2">Adresse</h3>
                     <p class="text-neutral-gray">
-                      Zone Industrielle<br>
-                      Casablanca, Maroc
+                      IMM EL KHIATI<br>
+                      ETAGE N°03 APP N°05<br>
+                      AV HASSAN II MHAITA<br>
+                      TAROUDANT
                     </p>
                   </div>
                 </div>
@@ -156,7 +158,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
               </svg>
               <p class="text-gray-500">Carte Google Maps</p>
-              <p class="text-sm text-gray-400">Zone Industrielle, Casablanca, Maroc</p>
+              <p class="text-sm text-gray-400">IMM EL KHIATI, AV HASSAN II MHAITA, TAROUDANT</p>
             </div>
           </div>
         </div>

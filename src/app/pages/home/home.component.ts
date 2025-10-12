@@ -133,7 +133,7 @@ import { LogoCloudComponent } from '../../components/logo-cloud/logo-cloud.compo
               <a [routerLink]="['/produits', mainProduct.slug]" class="btn-primary flex-1 text-center">
                 Voir les détails
               </a>
-              <a href="/contact" class="btn-ghost flex-1 text-center">
+              <a routerLink="/contact" class="btn-ghost flex-1 text-center">
                 Demander un devis
               </a>
             </div>
@@ -263,8 +263,8 @@ export class HomeComponent implements OnInit {
   applications: Application[] = [];
   
   heroCtas = [
-    { text: 'Demander un devis', href: '/contact', primary: true },
-    { text: 'Découvrir nos produits', href: '/produits', primary: false }
+    { text: 'Demander un devis', routerLink: '/contact', primary: true },
+    { text: 'Découvrir nos produits', routerLink: '/produits', primary: false }
   ];
 
   constructor(

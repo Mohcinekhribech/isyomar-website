@@ -1,10 +1,11 @@
 import { Component, Input } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-hero',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, RouterModule],
   template: `
     <section class="relative text-primary-white section-padding min-h-screen flex items-center" 
              [style.background-image]="'url(https://image.runwayaleph.ai/uploads/1f7c2d7c-ee23-4a1e-8e79-ba40e1fa684a.png)'"
@@ -23,7 +24,7 @@ import { CommonModule } from '@angular/common';
           <div class="flex flex-col sm:flex-row gap-6 justify-center">
             <a 
               *ngFor="let cta of ctas" 
-              [href]="cta.href"
+              [routerLink]="cta.routerLink"
               [class]="cta.primary ? 'btn-primary text-lg px-8 py-4 font-semibold shadow-2xl hover:shadow-3xl transform hover:scale-105 transition-all duration-300' : 'text-lg px-8 py-4 font-semibold border-2 border-white bg-white/20 hover:bg-white/30 hover:border-white backdrop-blur-sm transform hover:scale-105 transition-all duration-300 text-white rounded-lg'"
               class="inline-flex items-center justify-center min-w-[200px]"
             >
@@ -42,5 +43,5 @@ import { CommonModule } from '@angular/common';
 export class HeroComponent {
   @Input() title: string = '';
   @Input() subtitle: string = '';
-  @Input() ctas: Array<{text: string, href: string, primary: boolean}> = [];
+  @Input() ctas: Array<{text: string, routerLink: string, primary: boolean}> = [];
 }

@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { RouterModule } from '@angular/router';
 import { ServicesService } from '../../services/services.service';
 import { Service } from '../../models/service.model';
 import { ServiceCardComponent } from '../../components/service-card/service-card.component';
@@ -8,7 +9,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
 @Component({
   selector: 'app-services',
   standalone: true,
-  imports: [CommonModule, ServiceCardComponent, SectionTitleComponent],
+  imports: [CommonModule, RouterModule, ServiceCardComponent, SectionTitleComponent],
   template: `
     <!-- Hero Section -->
     <section class="bg-primary-black text-primary-white section-padding">
@@ -95,7 +96,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
           Contactez notre équipe commerciale pour discuter de vos besoins et obtenir un devis personnalisé.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="/contact" class="btn-ghost">
+          <a routerLink="/contact" class="btn-ghost">
             Demander un devis
           </a>
           <a href="https://wa.me/212XXXXXXXXX?text=Bonjour%20ISYOMAR,%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20services" 

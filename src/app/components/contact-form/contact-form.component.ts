@@ -142,7 +142,7 @@ import { FormBuilder, FormGroup, Validators, ReactiveFormsModule } from '@angula
       <button
         type="submit"
         [disabled]="contactForm.invalid || isSubmitting"
-        class="w-full btn-primary disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+        class="w-full btn-contact disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
       >
         <span *ngIf="!isSubmitting">Envoyer via WhatsApp</span>
         <span *ngIf="isSubmitting">Préparation...</span>

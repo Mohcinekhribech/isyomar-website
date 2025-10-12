@@ -1,11 +1,12 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { RouterModule } from '@angular/router';
 import { SectionTitleComponent } from '../../components/section-title/section-title.component';
 
 @Component({
   selector: 'app-about',
   standalone: true,
-  imports: [CommonModule, SectionTitleComponent],
+  imports: [CommonModule, RouterModule, SectionTitleComponent],
   template: `
     <!-- Hero Section -->
     <section class="bg-primary-black text-primary-white section-padding">
@@ -287,7 +288,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
           Découvrez comment ISYOMAR peut contribuer au succès de votre entreprise avec des solutions sur mesure.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="/contact" class="btn-ghost">
+          <a routerLink="/contact" class="btn-ghost">
             Devenir partenaire
           </a>
           <a href="https://wa.me/212XXXXXXXXX?text=Bonjour%20ISYOMAR,%20je%20souhaite%20devenir%20partenaire" 

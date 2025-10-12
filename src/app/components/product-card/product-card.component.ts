@@ -19,7 +19,7 @@ import { Product } from '../../models/product.model';
       </div>
       <div class="p-6">
         <div class="flex items-center justify-between mb-3">
-          <span class="badge-accent">{{ product.category }}</span>
+          <span class="badge-category">{{ product.category }}</span>
         </div>
         <h3 class="text-xl font-semibold text-primary-black mb-3 group-hover:text-accent-gold transition-colors">
           {{ product.name }}

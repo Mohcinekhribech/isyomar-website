@@ -34,7 +34,7 @@ import { RouterModule } from '@angular/router';
           
           <!-- CTA Button -->
           <div class="hidden md:block">
-            <a href="/contact" class="btn-primary">
+            <a routerLink="/contact" class="btn-contact">
               Contact
             </a>
           </div>
@@ -69,9 +69,9 @@ import { RouterModule } from '@angular/router';
             {{ item.label }}
           </a>
           <a 
-            href="/contact" 
+            routerLink="/contact" 
             (click)="closeMobileMenu()"
-            class="btn-primary block text-center mx-3 mt-4"
+            class="btn-contact block text-center mx-3 mt-4"
           >
             Contact
           </a>

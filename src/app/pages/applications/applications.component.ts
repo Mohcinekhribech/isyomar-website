@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { RouterModule } from '@angular/router';
 import { ApplicationsService } from '../../services/applications.service';
 import { Application } from '../../models/application.model';
 import { ApplicationCardComponent } from '../../components/application-card/application-card.component';
@@ -8,7 +9,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
 @Component({
   selector: 'app-applications',
   standalone: true,
-  imports: [CommonModule, ApplicationCardComponent, SectionTitleComponent],
+  imports: [CommonModule, RouterModule, ApplicationCardComponent, SectionTitleComponent],
   template: `
     <!-- Hero Section -->
     <section class="bg-primary-black text-primary-white section-padding">
@@ -128,7 +129,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
           Notre équipe technique peut vous conseiller sur l'utilisation de nos produits pour votre application spécifique.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="/contact" class="btn-primary">
+          <a routerLink="/contact" class="btn-primary">
             Demander un conseil technique
           </a>
           <a href="https://wa.me/212XXXXXXXXX?text=Bonjour%20ISYOMAR,%20je%20souhaite%20obtenir%20des%20conseils%20techniques" 
