@@ -15,7 +15,7 @@
     "id": 2,
     "title": "Fonderie & Métallurgie",
     "description": "Moules de fonderie, coulée de métaux et procédés métallurgiques avec nos sables réfractaires.",
-    "image": "https://images.pexels.com/photos/1181533/pexels-photo-1181533.jpeg",
+    "image": "https://images.pexels.com/photos/7505186/pexels-photo-7505186.jpeg",
     "products": ["Silice"],
     "specs": {
       "purity": "SiO2 95-99%",
@@ -27,7 +27,7 @@
     "id": 3,
     "title": "Construction & BTP",
     "description": "Bétons haute performance, mortiers, enduits et matériaux de construction avec nos sables calibrés.",
-    "image": "https://images.pexels.com/photos/2363577/pexels-photo-2363577.jpeg",
+    "image": "https://images.pexels.com/photos/1116035/pexels-photo-1116035.jpeg",
     "products": ["Silice", "Sable de Tarfaya"],
     "specs": {
       "granulometry": "0-5 mm (Tarfaya) / 0.1-5.0 mm (Silice)",

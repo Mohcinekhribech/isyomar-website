@@ -90,8 +90,8 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
                   <div>
                     <h3 class="text-lg font-semibold text-primary-black mb-2">Email</h3>
                     <p class="text-neutral-gray">
-                      <a href="mailto:contact@isyomar.ma" class="hover:text-accent-gold transition-colors">
-                        contact@isyomar.ma
+                      <a href="mailto:isyomar.contact@gmail.com" class="hover:text-accent-gold transition-colors">
+                        isyomar.contact@gmail.com
                       </a>
                     </p>
                   </div>
@@ -126,7 +126,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
                 Pour une réponse rapide, contactez-nous directement sur WhatsApp.
               </p>
               <a 
-                href="https://wa.me/212662776576?text=Bonjour%20ISYOMAR,%20je%20souhaite%20obtenir%20des%20informations"
+                href="https://wa.me/2120638043946?text=Bonjour%20ISYOMAR,%20je%20souhaite%20obtenir%20des%20informations"
                 target="_blank" 
                 rel="noopener noreferrer"
                 class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg font-medium transition-colors duration-200 inline-flex items-center gap-2"
@@ -136,29 +136,6 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
                 </svg>
                 Ouvrir WhatsApp
               </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Map Section -->
-    <section class="section-padding bg-neutral-light">
-      <div class="container-custom">
-        <app-section-title
-          title="Notre Localisation"
-          subtitle="Trouvez-nous facilement"
-        ></app-section-title>
-        
-        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-          <div class="h-96 bg-gray-200 flex items-center justify-center">
-            <div class="text-center">
-              <svg class="w-16 h-16 text-gray-400 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-              </svg>
-              <p class="text-gray-500">Carte Google Maps</p>
-              <p class="text-sm text-gray-400">IMM EL KHIATI, AV HASSAN II MHAITA, TAROUDANT</p>
             </div>
           </div>
         </div>

@@ -163,7 +163,7 @@ import { SectionTitleComponent } from '../../components/section-title/section-ti
               Demander un devis
             </a>
             <a 
-              href="https://wa.me/212XXXXXXXXX?text=Bonjour%20ISYOMAR,%20je%20m'intéresse%20au%20produit%20{{ product.name }}"
+              href="https://wa.me/2120638043946?text=Bonjour%20ISYOMAR,%20je%20m'intéresse%20au%20produit%20{{ product.name }}"
               target="_blank" 
               rel="noopener noreferrer"
               class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-medium transition-colors duration-200 flex items-center justify-center gap-2"

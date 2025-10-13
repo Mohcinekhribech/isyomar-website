@@ -144,17 +144,19 @@ import { LogoCloudComponent } from '../../components/logo-cloud/logo-cloud.compo
 
     <!-- Products Section -->
     <section class="section-padding bg-white">
-      <div class="container-custom">
-        <app-section-title
-          title="Nos Produits"
-          subtitle="Découvrez notre gamme complète de matières premières de qualité supérieure"
-        ></app-section-title>
+      <div class="w-full px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+          <app-section-title
+            title="Nos Produits"
+            subtitle="Découvrez notre gamme complète de matières premières de qualité supérieure"
+          ></app-section-title>
+        </div>
         
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto">
           <app-product-card *ngFor="let product of featuredProducts" [product]="product"></app-product-card>
         </div>
         
-        <div class="text-center mt-12">
+        <div class="text-center mt-12 max-w-7xl mx-auto">
           <a routerLink="/produits" class="btn-primary">
             Voir tous nos produits
           </a>
@@ -187,7 +189,7 @@ import { LogoCloudComponent } from '../../components/logo-cloud/logo-cloud.compo
       <div class="container-custom">
         <app-section-title
           title="Pourquoi nous choisir"
-          subtitle="17 années d'expérience au service de l'excellence"
+          subtitle="+15 années d'expérience au service de l'excellence"
         ></app-section-title>
         
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">

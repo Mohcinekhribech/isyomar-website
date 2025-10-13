@@ -179,7 +179,7 @@ export class ContactFormComponent {
       const whatsappMessage = this.formatWhatsAppMessage(formData);
       
       // Rediriger vers WhatsApp avec le message formaté
-      const whatsappUrl = `https://wa.me/212662776576?text=${encodeURIComponent(whatsappMessage)}`;
+      const whatsappUrl = `https://wa.me/2120638043946?text=${encodeURIComponent(whatsappMessage)}`;
       window.open(whatsappUrl, '_blank');
       
       // Réinitialiser le formulaire après un court délai

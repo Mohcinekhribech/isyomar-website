@@ -66,7 +66,7 @@ import { ProductCardComponent } from '../../components/product-card/product-card
           <a routerLink="/contact" class="btn-ghost">
             Demander un conseil
           </a>
-          <a href="https://wa.me/212XXXXXXXXX?text=Bonjour%20ISYOMAR,%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20produits" 
+          <a href="https://wa.me/2120638043946?text=Bonjour%20ISYOMAR,%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20produits" 
              target="_blank" 
              rel="noopener noreferrer"
              class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-medium transition-colors duration-200 flex items-center justify-center gap-2">

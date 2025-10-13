@@ -66,7 +66,7 @@ import { ProductSpecs } from '../../models/product.model';
           </div>
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             <div class="bg-gray-50 rounded-xl p-6 text-center hover:shadow-md transition-shadow">
-              <div class="text-2xl font-bold text-primary-black mb-2">{{ specs.granulometrie }}</div>
+              <div class="text-2xl font-bold text-primary-black mb-2" [innerHTML]="getGranulometrieWithBreaks()"></div>
               <div class="text-sm text-neutral-gray font-medium">Granulométrie</div>
             </div>
             <div class="bg-gray-50 rounded-xl p-6 text-center hover:shadow-md transition-shadow">
@@ -110,4 +110,9 @@ import { ProductSpecs } from '../../models/product.model';
 })
 export class SpecsTableComponent {
   @Input() specs!: ProductSpecs;
+
+  getGranulometrieWithBreaks(): string {
+    if (!this.specs.granulometrie) return '';
+    return this.specs.granulometrie.replace(/\n/g, '<br>');
+  }
 }
